@@ -1,0 +1,2 @@
+import tailwind from '@tailwindcss/vite'
+export default {plugins:[tailwind()],base:'/ui/',build:{outDir:'../backend/public/ui',emptyOutDir:true,rollupOptions:{output:{manualChunks:{charts:["recharts"],syntax:["prism-react-renderer"],motion:["framer-motion"]}}}},server:{proxy:{'/api':'http://127.0.0.1:8000'}}}
